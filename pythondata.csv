@@ -1,0 +1,58 @@
+,,,Cover slip,,,,Lower sample,,,,,,,,,,,,,,
+Sample ID,Processor,Processing Date,Sample 1 mass (g),Sample 1 Sarcocystis present?,Sample 2 mass (g),Sample 2 Sarcocystis present?,McMaster's or Cover Slip,Sample 1.1 Sarcocystis present?,Sample 1.1 Sarcocystis count per __,Sample 1.2 Sarcocystis present?,Sample 1.2 Sarcocystis count per __,Sample 2.1 Sarcocystis present?,Sample 2.1 Sarcocystis count per __,Sample 2.2 Sarcocystis present?,Sample 2.2 Sarcocystis count per __,Light Microscopy Notes / other parasites encountered,Pentastome / helminth eggs encountered?,Possible Sarcocystis?,Ticks?,Sample for barcoding?,Barcoding tube #
+NN 1,ACP,2-May-25,0.7,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,apicomplexan mickey mouse x 10,NO,NO,NO,Yes,NN1
+NN 2,ACP,2-May-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"pentastome egg (possible) x24, round grainy oblong shape, clear round egg-shape, unk clear chain thing, deformed tan circular egg?, apicomplexan x 5",,,,Yes,NN2
+NN 3,ACP,2-May-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"apicomplexan x 8, clear oval w~ thick wall, Physaloptera x 21",YES,,NO,Yes,NN3
+NN 5,APN,5-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,egg x 9,YES,NO,NO,Yes,NN5_S
+NN 6,APN,2-Sept-25,5,Maybe,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"maybe nem egg x 3, tick x 1",,,YES,Yes,NN6 S
+NN 8,APN,5-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing of note,NO,NO,NO,Yes,NN8 S
+NN 9,APN,2-Sept-25,5,Maybe,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"eggs many diff kinds x 6 (stopped counting), mite, mite eggs ",,YES,,Yes,NN9 S
+NN 10,APN,2-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing of note,NO,NO,NO,Yes,NN10 S
+OP262,APN,2-Sept-25,5,Maybe,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mite/tick egg x 2, mite x 1",NO,YES,YES,Yes,OP262 S
+Pymo 1,Bee Collins,31-March-25,5,No,5,No,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,so many ticks and mites of all different sizes,NO,NO,YES,Yes,PyMo1_S
+Pymo 2,Erin Foy,26-March-25,5.1,Yes?,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"rotifers x 3, small nematode x 7, egg?, mite/ticks",,,YES,Yes,Pymo2_S
+Pymo 3,APN,26-March-25,3.15,No,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,egg? x 5,,,,No,NA
+Pymo 5,APN,23-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing of note,NO,NO,NO,Yes,PyMo5 S
+Pymo 6,APN,24-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing of note,NO,NO,NO,Yes,PyMo6 S
+Pymo 7,Bee Collins,25-March-25,5,No,5,No,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,big brown eggs? pictures (maybe pentastome?),,,NO,Yes,Pymo7_S
+Pymo 8 ,Cristina Payst,15-Apr-25,5,No,5,No,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"brown egg pictures taken x 11, apicomplexan x 1, oblong things possible mite egg pics taken as unk x 4. 2nd sample: brown eggs x 6, apicomplexan x 2, oblong mite egg x 1, mite/tick x 2",,,,No,NA
+Pymo 9,Abi Finch,25-March-25,3,Yes?,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,parasite egg? pic on Alex's phone,,,NO,Yes,Pymo9_S
+Pymo 10,APN,10-Sept-25,5,Maybe,5,Maybe,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mite egg x26, other egg? x 13, stopped counting @2nd coverslip more of the same",,YES,YES,Yes,PyMo10 S
+Pymo 11,Erin Foy/ACP,16-Apr-25,5,No,5,No,Cover slip,No,NA,NA,NA,No,NA,NA,NA,"tick x 2, mass of egg-like structures (clearcircles w/bubbles) like 3/4 of them, possible flea, insect larvae? clear parasite egg likely nematode, mite x 1",,,YES,No,NA
+Pymo 12,Abi Finch,25-March-25,4.2,No,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"egg? photo on computer, several capillaria eggs on both cover and MM, ticks/other mites",,,YES,No,NA
+Pymo 13,APN,10-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"oil droplets, took 1 pic of maybe S but doubtful",NO,YES,NO,Yes,PyMo13 S
+Pymo 14,APN,23-Sept-25,5,Maybe,5,Maybe,NA,NA,NA,NA,NA,NA,NA,NA,NA,"egg x50+, pent egg? x50+ maybe not pent, nem egg x3",,,,Yes,PyMo14 S
+Pymo 16,Cristina Payst,2-Apr-25,5,No,5,Yes?,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"many round yellow objects (pollen?), elongate eggs, small ~5 on 40x elongate objects maybe Sarcocystis?, round more full/darker eggs",,,,Yes,PyMo16_S
+Pymo 17,Cristina Payst,8-Apr-25,5,No,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"many clear round objects around Sarco size but not oval, no spots inside. several tick eggs x5. mites x 3, elongate eggs x3, apicomplexan x1",,,,No,NA
+Pymo 18,APN,10-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mites x 11, mite/tick eggs x3, egg? maybe tick egg but smaller x 3, small brown egg x 1, nematode egg x1",YES,NO,YES,Yes,PyMo18 S
+Pymo 19,APN,23-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"tick/mite x1, tick x2, capillaria-like egg x4, other brown egg x4, mite egg x1",,,YES,Yes,PyMo19 S
+Pymo 20,Cristina Payst,8-Apr-25,5,No,5,No,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"small clear egg nematode? x ~100, mite egg x ~10, tick x 2, apicomplexan x 1",,,YES,No,NA
+Pymo 22,Cristina Payst,1-April-25,2.22,Yes?,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"some type of egg, looks like Sarco but too big?, brown egg (#2), gregarine/other apicomplexan?",,,,Yes,PyMo22_S
+Pymo 23,Cristina Payst,1-April-25,2,No,NA,NA,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"clear roundish eggs? (#1) McMasters slide full of these, yellow very round eggs (#2), dark / black thick poop -> feather bits in cover slip?, oval egg something inside (#3)",,,,Yes,PyMo23_S
+Pymo 23,APN,14-Apr-25,5,No,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"tick x1, mite eggs x 2, large brown eggs x~10",,,YES,Yes,Py_23_S
+Pymo 24,APN,24-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing of note,NO,NO,NO,Yes,PyMo24 S
+Pymo 25,Erin Foy,16-Apr-25,5,No,4.2,No,Cover slip,No,NA,NA,NA,No,NA,NA,NA,"parasite egg, round multiple layers, air bubble on top x5, mite, rotifer-looking creature x3, mostly hair/little bone fragments, apicomplexan x2, large bug fragment? (maybe ant head), nematode (pics on phone)",,,,No,NA
+Pymo 26,APN,14-Apr-25,5,No,NA,NA,Cover slip,Yes?,NA,NA,NA,NA,NA,NA,NA,"brown egg? multiple layers x 4, mite egg x 5, smaller mite egg? x 3, apicomplexan x3, seeds?. in lower cover slip, some very round small objects (pics on phone) maybe Sarco?",,,,Yes,Py26_S
+Pymo 27,APN,27-Aug-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mite/tick egg x1, no sarco no helminth eggs",NO,NO,YES,Yes,PyMo27 S
+Pymo 28,APN,17-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mite egg x 47, nem egg x7, flea x1, brown egg, tick x1",,,,Yes,PyMo28 S
+Pymo 29,Cristina Payst,8-Apr-25,2.42,No,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"apicomplexan x 9, unknown parasite",,,,No,NA
+Pymo 30,ACP,2-May-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"insects-fleas? x 6, oval (Physalopterid?) clear nem eggs x 34, mite egg x 37, yellow big egg/seed? x1, yellow oval egg w/bubbles inside x 11, apicomplexan mickey mouse x 3",,,,Yes,PyMo 30
+Pymo 31,Erin Foy,2-Apr-25,5,No,5,No,McMaster's,No,NA,NA,NA,NA,NA,NA,NA,"apicomplexan x 1, egg (oval, multiple outer layers, a little dark inside, photo taken), pollen?, mite egg x1 photo",,,,Yes,PyMo31_S
+Pymo 32,APN,17-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"mite egg x 12, unk x2, unk 2x1, nem egg x2, tick x2",,,YES,Yes,PyMo32 S
+Pymo 33,APN,24-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"says 1/2 but no 2/2? mite egg x5, nem egg x2",,,,Yes,PyMo32 S
+Pymo 34,APN,14-Apr-25,5,Yes?,5,Yes?,Cover slip,No,NA,NA,NA,No,NA,NA,NA,"tick x 2, apicomplexan x 4, mite egg x1",,,YES,Yes,PyMo34_S
+Pymo 34,APN,24-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"thought already had 34 but vial def says 34... mite egg x1, flea x1",,,,Yes,PyMo34 S
+Pymo 35,APN,5-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"oily, nothing of note",NO,NO,NO,Yes,PyMo35_S
+Pymo 36,APN,24-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"eggs? large full x8, tick x1, egg? oblong x2, mite egg x6, nem egg x2, wrote maybe S but changed mind too big",,,YES,Yes,PyMo36 S
+Pymo 37,APN,24-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,says 2/2 but did not find 1/2? mite eggx3,,,,Yes,PyMo37 S
+Pymo 39,Erin Foy,30-Apr-25,5,No,NA,NA,Cover slip,Yes?,NA,NA,NA,NA,NA,NA,NA,unk mass of small cells (photos on cam) maybe aoil droplets from fat,NO,NO,NO,Yes,PyMo39
+Pymo 40,APN,30-Apr-25,5,No,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,,NO,NO,NO,Yes,PyMo40
+Pymo 42,ACP,30-Apr-25,5,Yes?,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"suspect sarcocystis? lots of small clear round things throughout sample. some clear egg-shaped things ~brown borders - photo taken, 1 mickey mouse apicomplexan, Ascarida galli",,,,Yes,PyMo42
+Pymo 44,APN,10-Sept-25,5,Yes,5,Yes,NA,NA,NA,NA,NA,NA,NA,NA,NA,"tick x1, mite egg x 6, strongly suspect S",NO,YES,YES,Yes,PyMo44 S
+Pymo 45,APN,17-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"oily, lots of bubbles nothing of note",NO,NO,NO,Yes,PyMo45 S
+Pymo 46,APN,27-Aug-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"white round egg? x 10, mite/tick egg x 2, other unknown ~50uM",,,,Yes,PyMo46 S
+Pymo 47,ACP,30-Apr-25,5,No,NA,NA,Cover slip,No,NA,NA,NA,NA,NA,NA,NA,"round yellowy eggs x 7, apicomplexan x 3",,,NO,Yes,PyMo 47
+Pymo 61,APN,2-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,nothing notable fat/mucous,NO,NO,NO,Yes,PyMo61 S
+PYS1,APN,27-Aug-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"unk item may be egg or S, mite/tick egg x 17, unk egg? brown elongate full x 12, mite x 3, smaller rounder brown egg x 1",,,,Yes,PYS1 S
+PYS2156,APN,2-Sept-25,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,lots of rod bacteria,NO,NO,NO,Yes,2156 S
+PYS4,APN,24-Sept-25,5,No,5,No,NA,NA,NA,NA,NA,NA,NA,NA,NA,"many seeds, large egg? x16, mite egg x2, smaller maybe nem egg x1, capillaria egg x1",,,,Yes,PYS4 S
