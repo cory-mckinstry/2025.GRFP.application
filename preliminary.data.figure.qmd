@@ -5,6 +5,91 @@ format: html
 editor: visual
 ---
 
+## Library
+
+```{r}
+#| echo: true
+library(tidyverse)
+library(janitor)
+```
+
+
+
 ## Data
 
+Reading in data from pythons and roadkill snakes, then cutting out unneccessary information and combining them into a single dataframe
+
+```{r}
+pythondata <- read.csv("pythondata.csv")
+dissectiondata <- read.csv("dissectiondata.csv")
+
+pythondata <- pythondata |>
+  row_to_names(row_number = 1) |> # first row becomes column names
+  clean_names() |> # spaces are removed from column names
+  select(
+    sample_id,
+    ticks) |> # keep only specified columns
+  mutate(species = "Python bivittatus",
+         ticks = case_when(
+           ticks == "YES" ~ 1,
+           ticks == "NO" ~ 0,
+           ticks == "" ~ NA)) # standardize value format, add species
+
+dissectiondata <- dissectiondata |>
+  row_to_names(row_number = 1) |>
+  clean_names() |>
+  select(
+    snake_species,
+    tick_s_found_in_gut,
+    gut_contents_by_category) |>
+  rename(
+    species = snake_species,
+    ticks = tick_s_found_in_gut,
+    gut_contents = gut_contents_by_category) |> # rename columns
+  mutate(ticks = case_when(
+    ticks == "Yes" ~ 1,
+    ticks == "No" ~0,
+    ticks == "" ~ NA))
+
+combineddata <- bind_rows(pythondata, dissectiondata) |>
+  mutate(sample_id = NULL,
+         preytype = case_when(
+           species %in% c("Crotalus horridus","Crotalus adamanteus",
+             "Agkistrodon contortrix") ~ "mostly_mammals",
+           species %in% c("Agkistrodon piscivorus",
+           "Coluber constrictor", "Pantherophis guttatus",
+           "Pantherophis alleghaniensis", "Pituophis melanoleucus",
+           "Python bivittatus") ~ "some_mammals",
+           TRUE ~ "rarely_mammals"),
+         preytype = factor(preytype, levels = c(
+    "mostly_mammals", "some_mammals", "rarely_mammals")))
+
+speciesdata <- combineddata |>
+  group_by(species, preytype) %>%
+  summarise(
+    proportion = mean(ticks, na.rm = TRUE),
+    n = n()) |>
+  ungroup()
+```
+
+## Figure
+
+Create the figure using species data. 
+
+```{r}
+speciesdata |>
+ggplot(
+  aes(x = preytype, y = proportion, fill = preytype)) +
+  geom_boxplot() +
+  geom_jitter(aes(color = preytype), alpha = 0.5) +
+  scale_fill_manual(values = c(rarely_mammals = "#20A486FF",
+                    some_mammals = "#2C728EFF",
+                    mostly_mammals = "#404688FF")) +
+  scale_color_manual(values = c(rarely_mammals = "#35B779FF",
+                    some_mammals = "#365D8EFF",
+                    mostly_mammals = "#481F70FF"))+
+  theme_minimal() +
+  labs(x = "Diet", y = "Proportion of Individuals with Ticks in gut")+
+  theme(legend.position = "none")
+```
 
