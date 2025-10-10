@@ -5,14 +5,16 @@ format: html
 editor: visual
 ---
 
+
 ## Library
 
 ```{r}
 #| echo: true
 library(tidyverse)
 library(janitor)
+library(emmeans)
+library(lme4)
 ```
-
 
 
 ## Data
@@ -54,27 +56,53 @@ dissectiondata <- dissectiondata |>
 combineddata <- bind_rows(pythondata, dissectiondata) |>
   mutate(sample_id = NULL,
          preytype = case_when(
-           species %in% c("Crotalus horridus","Crotalus adamanteus",
-             "Agkistrodon contortrix") ~ "mostly_mammals",
-           species %in% c("Agkistrodon piscivorus",
-           "Coluber constrictor", "Pantherophis guttatus",
-           "Pantherophis alleghaniensis", "Pituophis melanoleucus",
-           "Python bivittatus") ~ "some_mammals",
-           TRUE ~ "rarely_mammals"),
+           species %in% c("Crotalus horridus",
+                          "Crotalus adamanteus",
+                          "Agkistrodon contortrix",
+                          "Coluber constrictor",
+                          "Python bivittatus",
+                          "Pituophis melanoleucus",
+                          "Pantherophis guttatus",
+                          "Pantherophis alleghaniensis",
+                          "Masticophis flagellum",
+                          "Lampropeltis triangulum")
+           ~ "Frequently",
+           species %in% c("Agkistrodon piscivorous",
+                          "Lampropeltis getula",
+                          "Lampropeltis elapsoides",
+                          "Lampropeltis rhombomaculata",
+                          "Sistrurus miliarius")
+           ~ "Occasionally",
+           TRUE ~ "Rarely"),
          preytype = factor(preytype, levels = c(
-    "mostly_mammals", "some_mammals", "rarely_mammals")))
+    "Frequently", "Occasionally", "Rarely")),
+    preytype_bin = if_else(preytype == "Rarely", "No", "Yes"))
+
+combineddatasubset <- combineddata |>
+  group_by(species) |>
+  filter(n() > 10) |>
+  ungroup()
 
 speciesdata <- combineddata |>
-  group_by(species, preytype) %>%
+  group_by(species, preytype, preytype_bin) %>%
   summarise(
     proportion = mean(ticks, na.rm = TRUE),
     n = n()) |>
   ungroup()
+
+speciesdatasubset <- combineddatasubset |>
+  group_by(species, preytype, preytype_bin) |>
+  summarise(
+    proportion = mean(ticks, na.rm = TRUE),
+    n = n())
 ```
 
-## Figure
+
+## Figures
 
 Create the figure using species data. 
+
+*Full data set, rarely/occasionally/frequently bins*
 
 ```{r}
 speciesdata |>
@@ -82,14 +110,87 @@ ggplot(
   aes(x = preytype, y = proportion, fill = preytype)) +
   geom_boxplot() +
   geom_jitter(aes(color = preytype), alpha = 0.5) +
-  scale_fill_manual(values = c(rarely_mammals = "#20A486FF",
-                    some_mammals = "#2C728EFF",
-                    mostly_mammals = "#404688FF")) +
-  scale_color_manual(values = c(rarely_mammals = "#35B779FF",
-                    some_mammals = "#365D8EFF",
-                    mostly_mammals = "#481F70FF"))+
+  scale_fill_manual(values = c(Rarely = "#20A486FF",
+                    Occasionally = "#2C728EFF",
+                    Frequently = "#404688FF")) +
+  scale_color_manual(values = c(Rarely = "#35B779FF",
+                    Occasionally = "#365D8EFF",
+                    Frequently = "#481F70FF"))+
   theme_minimal() +
-  labs(x = "Diet", y = "Proportion of Individuals with Ticks in gut")+
+  labs(
+    x = "Does the Species Eat Mammals?",
+    y = "Proportion with Ticks in Gut")+
   theme(legend.position = "none")
 ```
 
+*Species with n > 10, rarely/occasionally/frequently bins*
+
+```{r}
+speciesdatasubset |>
+ggplot(
+  aes(x = preytype, y = proportion, fill = preytype)) +
+  geom_boxplot() +
+  geom_jitter(aes(color = preytype), alpha = 0.5) +
+  scale_fill_manual(values = c(Rarely = "#20A486FF",
+                    Occasionally = "#2C728EFF",
+                    Frequently = "#404688FF")) +
+  scale_color_manual(values = c(Rarely = "#35B779FF",
+                    Occasionally = "#365D8EFF",
+                    Frequently = "#481F70FF"))+
+  theme_minimal() +
+  labs(
+    x = "Does the Species Eat Mammals?",
+    y = "Proportion with Ticks in Gut")+
+  theme(legend.position = "none")
+```
+
+*Full dataset, yes/no bins*
+
+```{r}
+speciesdata |>
+ggplot(
+  aes(x = preytype_bin, y = proportion, fill = preytype_bin)) +
+  geom_boxplot() +
+  geom_jitter(aes(color = preytype_bin), alpha = 0.5) +
+  scale_fill_manual(values = c(No = "#20A486FF",
+                    Yes = "#404688FF")) +
+  scale_color_manual(values = c(No = "#35B779FF",
+                    Yes = "#481F70FF"))+
+  theme_minimal() +
+  labs(
+    x = "Does the Species Eat Mammals?",
+    y = "Proportion with Ticks in Gut")+
+  theme(legend.position = "none")
+```
+
+*n > 10, yes/no bins*
+
+```{r}
+speciesdatasubset |>
+ggplot(
+  aes(x = preytype_bin, y = proportion, fill = preytype_bin)) +
+  geom_boxplot() +
+  geom_jitter(aes(color = preytype_bin), alpha = 0.5) +
+  scale_fill_manual(values = c(No = "#20A486FF",
+                    Yes = "#404688FF")) +
+  scale_color_manual(values = c(No = "#35B779FF",
+                    Yes = "#481F70FF"))+
+  theme_minimal() +
+  labs(
+    x = "Mammal-eating Species?",
+    y = "Proportion with Ticks in Gut")+
+  theme(legend.position = "none")
+```
+
+## Modeling
+
+```{r}
+model <- glmer(ticks ~ preytype + (1 | species),
+               data = combineddatasubset, family = binomial)
+emmeans(model, pairwise ~ preytype, adjust = "tukey")
+
+model2 <- glmer(ticks ~ preytype_bin + (1 | species),
+               data = combineddatasubset, family = binomial)
+emmeans(model2, pairwise ~ preytype_bin, adjust = "tukey")
+
+```
